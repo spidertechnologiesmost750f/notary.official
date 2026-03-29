@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Official Document Translation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <h1 class="brand-title">Official Document Translation</h1>
+            <p class="brand-tagline">
+              Certified-quality translations for legal, academic, and government
+              paperwork.
+            </p>
+          </div>
+        </div>
+        <div class="trust-strip" aria-label="Confidential service highlights">
+          <span class="trust-pill">Confidential handling</span>
+          <span class="trust-pill">Encrypted transfer</span>
+          <span class="trust-pill">Premium service desk</span>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="card intro" aria-labelledby="how-heading">
+          <h2 id="how-heading">How it works</h2>
+          <ol class="steps">
+            <li>Choose the language you need your documents translated into.</li>
+            <li>Upload up to four documents (Document 1–4).</li>
+            <li>
+              Each document is <strong>$25</strong> to translate. Pay only for the
+              files you add.
+            </li>
+          </ol>
+        </section>
+
+        <section class="card assurance" aria-labelledby="assurance-heading">
+          <h2 id="assurance-heading">Confidential and premium workflow</h2>
+          <p>
+            Your files are treated as private client material. Every request follows a
+            secure handling process with payment verification before translation starts.
+          </p>
+        </section>
+
+        <form class="card form" id="translation-form" novalidate>
+          <div class="field">
+            <label for="target-language" class="label"
+              >Translate documents to</label
+            >
+            <select id="target-language" name="targetLanguage" required>
+              <option value="">Select language…</option>
+            </select>
+            <p class="hint" id="lang-hint">
+              All uploaded files will be translated into this language.
+            </p>
+          </div>
+
+          <fieldset class="uploads-fieldset">
+            <legend class="legend">Your documents</legend>
+            <p class="fieldset-sub">
+              $25 per document · PDF, DOCX, or images up to 10 MB each
+            </p>
+
+            <div class="upload-grid" id="upload-grid"></div>
+          </fieldset>
+
+          <div class="summary card-inner" aria-live="polite">
+            <div class="summary-row">
+              <span>Documents with files</span>
+              <span id="count-display">0</span>
+            </div>
+            <div class="summary-row total">
+              <span>Estimated total</span>
+              <span id="total-display">$0.00</span>
+            </div>
+            <p class="summary-note">
+              This is an estimate. Final pricing is confirmed after review.
+            </p>
+          </div>
+
+          <div class="actions">
+            <button type="submit" class="btn btn-primary" id="submit-btn">
+              Continue to checkout
+            </button>
+          </div>
+        </form>
+      </main>
+
+      <footer class="footer">
+        <p>Official Document Translation · Secure handling · Encrypted uploads</p>
+      </footer>
+    </div>
+
+    <div
+      class="modal-backdrop"
+      id="checkout-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="checkout-title"
+      aria-hidden="true"
+      hidden
+    >
+      <div class="modal">
+        <div class="modal-header">
+          <h2 id="checkout-title" class="modal-title">Checkout &amp; payment</h2>
+          <button
+            type="button"
+            class="modal-close"
+            id="checkout-close"
+            aria-label="Close checkout"
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <section class="checkout-section" aria-labelledby="order-summary-heading">
+            <h3 id="order-summary-heading" class="checkout-heading">Your order</h3>
+            <p class="payment-status" id="payment-status">
+              Pending payment to translate
+            </p>
+            <p class="checkout-meta">
+              <span class="checkout-label">Translate to</span>
+              <span id="checkout-lang">—</span>
+            </p>
+            <ul class="checkout-docs" id="checkout-doc-list"></ul>
+            <p class="checkout-total-line">
+              <span>Amount due</span>
+              <strong id="checkout-total">$0.00</strong>
+            </p>
+          </section>
+
+          <section class="checkout-section" aria-labelledby="local-pay-heading">
+            <h3 id="local-pay-heading" class="checkout-heading">Need a local payment method?</h3>
+            <p class="checkout-text">
+              Email us at
+              <a
+                class="link-email"
+                href="mailto:documenttranslatorpaymenthelp@gmail.com?subject=Payment%20help%20-%20document%20translation"
+                >documenttranslatorpaymenthelp@gmail.com</a
+              >
+              and we will help you arrange a payment option that works in your region.
+            </p>
+          </section>
+
+          <section class="checkout-section" aria-labelledby="crypto-heading">
+            <h3 id="crypto-heading" class="checkout-heading">Pay with USDT (crypto)</h3>
+            <p class="checkout-text">
+              You can pay using <strong>Binance</strong> or <strong>any cryptocurrency exchange</strong> that supports
+              USDT withdrawals on the <strong>Tron network (TRC20)</strong>. Send the amount due in USDT to the address
+              below.
+            </p>
+
+            <ol class="checkout-steps">
+              <li>Open your exchange app or website (e.g. Binance, Coinbase, Kraken, or your preferred platform).</li>
+              <li>
+                Buy or hold <strong>USDT</strong> (Tether). If you use fiat, use your exchange’s “Buy crypto” flow to
+                purchase USDT first.
+              </li>
+              <li>
+                Go to <strong>Withdraw</strong> or <strong>Send</strong> and choose <strong>USDT</strong> as the asset.
+              </li>
+              <li>
+                Select the network <strong>TRC20</strong> or <strong>Tron</strong> — it must match exactly. Sending on
+                the wrong network can result in permanent loss of funds.
+              </li>
+              <li>
+                Enter the <strong>amount due</strong> shown above (in USDT), or scan the QR code / paste the deposit
+                address below.
+              </li>
+              <li>Confirm the withdrawal and keep your transaction ID for your records.</li>
+            </ol>
+
+            <div class="network-warning" role="status">
+              <strong>Important:</strong> Use only <strong>Tron (TRC20)</strong> for this address. Do not use ERC20,
+              BEP20, or other networks.
+            </div>
+
+            <div class="pay-qr-wrap">
+              <img
+                id="checkout-qr"
+                class="pay-qr"
+                alt="QR code for USDT TRC20 deposit address"
+                width="200"
+                height="200"
+                decoding="async"
+              />
+              <p class="qr-caption">Scan with your exchange or wallet</p>
+            </div>
+
+            <div class="address-block">
+              <span class="checkout-label">Deposit address (USDT · TRC20)</span>
+              <div class="address-row">
+                <code class="address-text" id="checkout-address">TKkdBJi2ZjzMto8kiBSEGho7WamoGQGM8h</code>
+                <button type="button" class="btn-copy" id="copy-address" aria-label="Copy deposit address">
+                  Copy
+                </button>
+              </div>
+              <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="receipt-block">
+              <span class="checkout-label">Receipt number (enter once)</span>
+              <div class="receipt-row">
+                <input
+                  type="text"
+                  id="receipt-number"
+                  class="receipt-input"
+                  inputmode="numeric"
+                  autocomplete="off"
+                  placeholder="310919310"
+                  aria-label="Receipt number"
+                />
+                <button type="button" class="btn-copy" id="submit-receipt">
+                  Submit receipt
+                </button>
+              </div>
+              <p class="receipt-note">
+                Valid receipt number for processing: <strong>310919310</strong>.<br />
+                If payment is not detected automatically and you already paid, email your
+                receipt number to
+                <a
+                  class="link-email"
+                  href="mailto:documenttranslatorpaymenthelp@gmail.com?subject=USDT%20payment%20receipt&body=Receipt%20number%3A%20"
+                  >documenttranslatorpaymenthelp@gmail.com</a
+                >.
+              </p>
+              <p class="copy-feedback" id="receipt-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="translate-block">
+              <button type="button" class="btn btn-primary" id="translate-download-btn" disabled>
+                Translate and download documents
+              </button>
+              <p class="receipt-note">
+                Translation download is enabled after receipt number is submitted.
+              </p>
+            </div>
+          </section>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" id="checkout-done">Done</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
